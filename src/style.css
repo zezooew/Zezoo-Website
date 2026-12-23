@@ -50,7 +50,7 @@ a { color: inherit; }
 .cl-ph { position: absolute; left: 0; top: 0; padding: 0; border: 0; background: none; cursor: pointer; opacity: 0; will-change: transform; }
 /* The print leans with the speed of the table and sinks a little while it is held. */
 .cl-ph-in { display: block; width: 100%; height: 100%; overflow: hidden; background: #d6ccb4; box-shadow: 0 18px 30px -22px rgb(60 40 20 / 0.55); transform: perspective(900px) rotateY(calc(var(--tilt) * 16deg)) scale(calc(1 - var(--press) * 0.07)); transition: opacity 0.25s, filter 0.25s, box-shadow 0.35s; }
-.cl-ph img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; user-select: none; -webkit-user-drag: none; transition: transform 0.8s var(--ease); }
+.cl-ph img { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; user-select: none; -webkit-user-drag: none; transition: transform 0.8s var(--ease); }
 .cl-ph.is-hover img, .cl-ph:focus-visible img { transform: scale(1.07); }
 .cl-ph.is-hover .cl-ph-in { box-shadow: 0 34px 50px -24px rgb(60 40 20 / 0.6); }
 .cl-stage:has(.is-hover) .cl-ph:not(.is-hover) .cl-ph-in, .cl.has-cat .cl-ph:not(.is-cat) .cl-ph-in { opacity: 0.32; filter: grayscale(0.7); }
@@ -96,7 +96,7 @@ a { color: inherit; }
 @keyframes cl-out { to { background-color: rgb(231 223 203 / 0); } }
 .cl-lb.is-closing > :not(.cl-lb-fig) { opacity: 0; transition: opacity 0.2s; }
 .cl-lb-fig { position: relative; width: min(72vw, calc((100svh - 190px) * var(--r))); max-height: calc(100svh - 160px); transform-origin: 0 0; box-shadow: 0 40px 80px -40px rgb(60 40 20 / 0.6); background: #d6ccb4; }
-.cl-lb-fig img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cl-lb-fig img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .cl-lb-fig img + img { opacity: 0; transition: opacity 0.5s; }
 .cl-lb-fig img.is-loaded { opacity: 1; }
 .cl-lb-close { position: absolute; top: var(--gut); right: var(--gut); display: flex; gap: 8px; align-items: center; padding: 6px 0; border: 0; background: none; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; }
