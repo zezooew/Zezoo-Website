@@ -1,12 +1,12 @@
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent } from 'react'
 
-const NAME = 'Noor Halberg'
+const NAME = 'Zezoo'
 const ROLE = 'Photographer & director'
 const CITY = 'Copenhagen'
 const ZONE = 'Europe/Copenhagen'
 const EMAIL = 'studio@noorhalberg.com'
 const AVAILABLE = 'Booking commissions from March'
-const BIO = 'Noor Halberg photographs rooms, light and the people who live in them. Interiors and travel stories for magazines, hotels and furniture makers, shot mostly on film.'
+const BIO = 'Zezoo photographs rooms, light and the people who live in them. Interiors and travel stories for magazines, hotels and furniture makers, shot mostly on film.'
 const CLIENTS = ['Halde Magazine', 'Atelier Nord', 'Maison Ferrand', 'Salt & Stone Hotels']
 const SOCIAL = [['Instagram', '#'], ['LinkedIn', '#'], ['Prints', '#']]
 
